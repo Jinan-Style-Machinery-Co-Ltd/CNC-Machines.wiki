@@ -2,6 +2,8 @@
 
 Do you want to learn something about 4 axis CNC router machine and 4th axis CNC router machine, which is also known as rotary axis CNC router, let's start the course.
 
+![4 Axis CNC Router](https://www.stylecnc.com/uploads/allimg/160518/1-16051QPS40-L.jpg)
+
 ## Definition
 
 The 4 axis CNC router machine actually refers to X, Y, Z, A (some people call it C, in fact, it is called a problem). The four axes are linked, which means that the four axes can move at the same time.
